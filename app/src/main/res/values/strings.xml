@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="book_title" translatable="false">Judul Buku</string>
+    <string name="author_name" translatable="false">Nama Pengarang</string>
+    <string name="app_name" translatable="false">AstrantiaBooks</string>
+    <string name="title_register" translatable="false">Buat Akun Baru</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password" translatable="false">Konfirmasi Password</string>
+    <string name="btn_register">Register</string>
+
+    <!-- 🔹 Judul Buku -->
+    <string-array name="data_title">
+        <item>Filosofi Teras</item>
+        <item>Bumi Manusia</item>
+        <item>Atomic Habits</item>
+        <item>Laut Bercerita</item>
+        <item>Laskar Pelangi</item>
+        <item>Harry Potter and the Sorcerers Stone</item>
+        <item>Harry Potter and the Chamber of Secrets</item>
+        <item>Harry Potter and the Prisoner of Azkaban</item>
+        <item>Harry Potter and the Goblet of Fire</item>
+        <item>Harry Potter and the Order of the Phoenix</item>
+        <item>Harry Potter and the Half-Blood Prince</item>
+        <item>Harry Potter and the Deathly Hallows</item>
+        <item>The Hunger Games</item>
+        <item>Catching Fire</item>
+        <item>Mockingjay</item>
+        <item>The Ballad of Songbirds and Snakes</item>
+        <item>Clean Code</item>
+        <item>The Pragmatic Programmer</item>
+        <item>Introduction to Algorithms</item>
+        <item>Code Complete</item>
+        <item>The Art of Computer Programming</item>
+        <item>Cracking the Coding Interview</item>
+        <item>Artificial Intelligence: A Modern Approach</item>
+        <item>Deep Learning</item>
+        <item>Refactoring</item>
+        <item>Soft Skills</item>
+    </string-array>
+
+    <!-- 🔹 Nama Pengarang -->
+    <string-array name="data_author">
+        <item>Henry Manampiring</item>
+        <item>Pramoedya Ananta Toer</item>
+        <item>James Clear</item>
+        <item>Leila S. Chudori</item>
+        <item>Andrea Hirata</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>J.K. Rowling</item>
+        <item>Suzanne Collins</item>
+        <item>Suzanne Collins</item>
+        <item>Suzanne Collins</item>
+        <item>Suzanne Collins</item>
+        <item>Robert C. Martin</item>
+        <item>Andrew Hunt, David Thomas</item>
+        <item>Thomas H. Cormen</item>
+        <item>Steve McConnell</item>
+        <item>Donald E. Knuth</item>
+        <item>Gayle Laakmann McDowell</item>
+        <item>Stuart Russell, Peter Norvig</item>
+        <item>Ian Goodfellow</item>
+        <item>Martin Fowler</item>
+        <item>John Sonmez</item>
+    </string-array>
+
+    <!-- 🔹 Gambar Buku -->
+    <array name="data_photo_buku">
+        <item>@drawable/filosofi_teras</item>
+        <item>@drawable/bumi_manusia</item>
+        <item>@drawable/atomic_habits</item>
+        <item>@drawable/laut_bercerita</item>
+        <item>@drawable/laskar_pelangi</item>
+        <item>@drawable/hp_1</item>
+        <item>@drawable/hp_2</item>
+        <item>@drawable/hp_3</item>
+        <item>@drawable/hp_4</item>
+        <item>@drawable/hp_5</item>
+        <item>@drawable/hp_6</item>
+        <item>@drawable/hp_7</item>
+        <item>@drawable/hg_1</item>
+        <item>@drawable/hg_2</item>
+        <item>@drawable/hg_3</item>
+        <item>@drawable/hg_4</item>
+        <item>@drawable/bc_1</item>
+        <item>@drawable/bc_2</item>
+        <item>@drawable/bc_3</item>
+        <item>@drawable/bc_4</item>
+        <item>@drawable/bc_5</item>
+        <item>@drawable/bc_6</item>
+        <item>@drawable/bc_7</item>
+        <item>@drawable/bc_8</item>
+        <item>@drawable/bc_9</item>
+        <item>@drawable/bc_10</item>
+    </array>
+
+    <!-- 🔹 Kategori -->
+    <string-array name="data_category">
+        <item>Self-Development</item>
+        <item>Fiksi Sejarah</item>
+        <item>Self-Development</item>
+        <item>Fiksi</item>
+        <item>Fiksi Anak</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Fantasi</item>
+        <item>Distopia</item>
+        <item>Distopia</item>
+        <item>Distopia</item>
+        <item>Distopia</item>
+        <item>Pemrograman</item>
+        <item>Pemrograman</item>
+        <item>Ilmu Komputer</item>
+        <item>Pemrograman</item>
+        <item>Ilmu Komputer</item>
+        <item>Pemrograman</item>
+        <item>Kecerdasan Buatan</item>
+        <item>Kecerdasan Buatan</item>
+        <item>Pemrograman</item>
+        <item>Pengembangan Diri</item>
+    </string-array>
+
+    <!-- 🔹 Tahun Terbit -->
+    <integer-array name="data_release_year">
+        <item>2018</item>
+        <item>1980</item>
+        <item>2018</item>
+        <item>2017</item>
+        <item>2005</item>
+        <item>1997</item>
+        <item>1998</item>
+        <item>1999</item>
+        <item>2000</item>
+        <item>2003</item>
+        <item>2005</item>
+        <item>2007</item>
+        <item>2008</item>
+        <item>2009</item>
+        <item>2010</item>
+        <item>2020</item>
+        <item>2008</item>
+        <item>1999</item>
+        <item>2009</item>
+        <item>2004</item>
+        <item>1968</item>
+        <item>2015</item>
+        <item>2010</item>
+        <item>2016</item>
+        <item>1999</item>
+        <item>2014</item>
+    </integer-array>
+
+    <!-- 🔹 Deskripsi Buku -->
+    <string-array name="data_description_buku">
+        <item>Filosofi Teras membahas filosofi Stoisisme dan bagaimana ajarannya dapat diterapkan untuk mengatasi stres, amarah, dan kekecewaan dalam kehidupan modern. Buku ini memandu pembaca untuk fokus pada hal-hal yang bisa dikendalikan, menerima kenyataan dengan lapang dada, dan membangun ketenangan batin melalui pemahaman diri yang mendalam.</item>
+        <item>Bumi Manusia adalah kisah perjuangan Minke, seorang pemuda pribumi cerdas yang berjuang menghadapi diskriminasi kolonial. Melalui kisah cinta dan perlawanan, novel ini menggambarkan kebangkitan kesadaran nasional serta pergeseran sosial di Hindia Belanda.</item>
+        <item>Atomic Habits menjelaskan bagaimana perubahan kecil dapat membawa dampak besar dalam hidup. James Clear mengajarkan strategi membentuk kebiasaan baik, menghapus kebiasaan buruk, dan menciptakan sistem yang konsisten untuk pertumbuhan pribadi yang berkelanjutan.</item>
+        <item>Laut Bercerita mengisahkan perjuangan aktivis mahasiswa yang hilang secara misterius di masa kekuasaan otoriter. Dengan narasi dua sisi — korban dan keluarga yang ditinggalkan — buku ini menyoroti kehilangan, ingatan, dan perjuangan melawan ketidakadilan.</item>
+        <item>Laskar Pelangi menuturkan kisah sepuluh anak miskin di Belitung yang berjuang menempuh pendidikan di sekolah sederhana. Dengan semangat pantang menyerah dan harapan yang kuat, mereka membuktikan bahwa mimpi dapat dicapai dengan ketulusan dan tekad.</item>
+        <item>Harry Potter and the Sorcerer’s Stone memperkenalkan dunia sihir melalui petualangan Harry di Hogwarts. Ia menemukan identitasnya sebagai penyihir dan menghadapi misteri Batu Bertuah serta ancaman dari kekuatan gelap yang mulai bangkit.</item>
+        <item>Harry Potter and the Chamber of Secrets melanjutkan perjalanan Harry di tahun keduanya di Hogwarts. Ketika Kamar Rahasia dibuka kembali, ia harus memecahkan misteri kuno untuk menyelamatkan teman-temannya dari bahaya yang mengancam.</item>
+        <item>Harry Potter and the Prisoner of Azkaban membawa pembaca ke kisah yang lebih gelap dan emosional. Harry menghadapi Sirius Black, tawanan yang kabur dari Azkaban, hanya untuk menemukan kebenaran tentang masa lalunya.</item>
+        <item>Harry Potter and the Goblet of Fire menghadirkan Turnamen Triwizard yang berbahaya. Di balik kompetisi, Voldemort kembali bangkit dan dunia sihir tidak akan pernah sama lagi.</item>
+        <item>Harry Potter and the Order of the Phoenix menyoroti perjuangan Harry melawan ketidakadilan dan korupsi di dunia sihir. Ia membentuk Dumbledore’s Army dan belajar arti keberanian sejati.</item>
+        <item>Harry Potter and the Half-Blood Prince menggali masa lalu Voldemort dan rahasia di balik kekuatannya. Harry belajar bahwa untuk mengalahkan kejahatan, ia harus memahami asal-usulnya.</item>
+        <item>Harry Potter and the Deathly Hallows adalah akhir epik dari perjalanan Harry. Dalam pencarian Horcrux, ia dan sahabatnya menghadapi pertempuran besar antara kebaikan dan kejahatan.</item>
+        <item>The Hunger Games menggambarkan dunia dystopia di mana anak muda dipaksa bertarung sampai mati untuk hiburan publik. Katniss Everdeen menjadi simbol pemberontakan dan harapan bagi rakyat Panem.</item>
+        <item>Catching Fire menunjukkan konsekuensi dari kemenangan Katniss. Ia menjadi simbol perlawanan dan kembali ke arena dalam permainan yang lebih berbahaya.</item>
+        <item>Mockingjay menceritakan revolusi penuh terhadap Capitol. Katniss harus memilih antara balas dendam, kemanusiaan, dan kebebasan bagi Panem.</item>
+        <item>The Ballad of Songbirds and Snakes adalah prekuel yang menelusuri asal mula Hunger Games dan masa muda Presiden Snow, mengungkap bagaimana kekuasaan membentuk manusia.</item>
+        <item>Clean Code adalah panduan bagi programmer profesional untuk menulis kode yang bersih, mudah dibaca, dan berkelanjutan. Buku ini memberikan contoh nyata dan prinsip desain yang dapat meningkatkan kualitas perangkat lunak.</item>
+        <item>The Pragmatic Programmer mengajarkan cara berpikir praktis dan efisien dalam membangun perangkat lunak. Buku ini menekankan pentingnya pembelajaran berkelanjutan, fleksibilitas, dan kreativitas dalam pengembangan teknologi.</item>
+        <item>Introduction to Algorithms menyajikan pembahasan mendalam tentang algoritma dan struktur data. Buku ini menjadi referensi utama di dunia akademik dan industri untuk memahami logika komputasi.</item>
+        <item>Code Complete adalah panduan komprehensif untuk menulis kode berkualitas tinggi. Buku ini menyoroti praktik terbaik dalam desain, arsitektur, dan proses pengembangan perangkat lunak.</item>
+        <item>The Art of Computer Programming adalah karya monumental Donald Knuth yang membahas teori algoritma dan analisis matematisnya. Dikenal sebagai kitab suci bagi ilmuwan komputer.</item>
+        <item>Cracking the Coding Interview memberikan panduan dan strategi menghadapi wawancara kerja di perusahaan teknologi besar seperti Google atau Microsoft. Dilengkapi dengan contoh soal dan penjelasan rinci.</item>
+        <item>Artificial Intelligence: A Modern Approach adalah buku klasik tentang kecerdasan buatan. Buku ini menjelaskan teori dasar AI, pembelajaran mesin, dan penerapannya di dunia nyata.</item>
+        <item>Deep Learning karya Ian Goodfellow membahas konsep inti jaringan saraf dan pembelajaran mendalam. Buku ini menggabungkan teori, riset, dan praktik untuk memahami kecerdasan buatan modern.</item>
+        <item>Refactoring menjelaskan bagaimana meningkatkan desain perangkat lunak tanpa mengubah perilakunya. Buku ini membantu programmer menjaga kualitas kode dan mencegah penurunan performa sistem.</item>
+        <item>Soft Skills adalah panduan bagi pengembang perangkat lunak untuk sukses tidak hanya secara teknis tetapi juga dalam kehidupan profesional dan pribadi. Buku ini membahas karier, komunikasi, produktivitas, dan keseimbangan hidup.</item>
+    </string-array>
+
+    <string name="list">List</string>
+    <string name="grid">Grid</string>
+</resources>
