@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.AplikasiLoginModern" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Base.Theme.AplikasiLoginModern" parent="Theme.Material3.DayNight.NoActionBar">
 
         <item name="colorPrimary">@color/powderblue</item>
         <item name="colorOnPrimary">@color/white</item>

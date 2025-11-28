@@ -9,12 +9,11 @@
         android:layout_width="match_parent"
         android:layout_height="65dp"
         android:layout_alignParentBottom="true"
-        android:background="?attr/colorSurface"
+        android:background="@drawable/nav_bg_rounded"
         android:elevation="4dp"
         app:tabGravity="fill"
-        app:tabIndicatorColor="?attr/colorPrimary"
         app:tabMode="fixed"
-        app:tabTextColor="?attr/colorPrimary" />
+        app:tabTextColor="@color/white" />
     <androidx.viewpager.widget.ViewPager
 
         android:id="@+id/view_pager"

@@ -13,7 +13,7 @@
         android:label="Aplikasi Daftar Buku"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AplikasiLoginModern">
+        android:theme="@style/Base.Theme.AplikasiLoginModern">
 
         <activity
             android:name=".MainActivity"
